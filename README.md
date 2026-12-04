@@ -63,7 +63,6 @@ Because `mindweave/food-delivery-orders` models city-wide delivery orders with e
 ## 6. Repository Structure
 ```text
 data_science/
-├── README.md                 # Complete project documentation, findings & roadmap
 ├── requirements.txt          # Python dependencies
 ├── api_connector.py          # Reusable Hugging Face REST API client & schema adapter
 ├── run_analysis.py           # End-to-end statistical analysis & chart generator
